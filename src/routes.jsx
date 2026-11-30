@@ -1,6 +1,7 @@
 import {
   BanknotesIcon,
   CalendarIcon,
+  DocumentArrowDownIcon,
   HomeIcon,
   MapIcon,
   MapPinIcon,
@@ -24,6 +25,7 @@ import Quotas from "./pages/dashboard/quotas";
 import CreateQuota from "./custom/components/cuotas/CreateQuota";
 import EditQuota from "./custom/components/cuotas/EditQuota";
 import Schedule from "./pages/dashboard/schedule";
+import IndividualReport from "./pages/dashboard/individualReport";
 import { SignIn, SignUp } from "./pages/auth";
 
 const icon = {
@@ -177,6 +179,12 @@ export const routes = [
             element: <Edit />,
           }
         ],
+      },
+      {
+        icon: <DocumentArrowDownIcon {...icon} />,
+        name: "Reporte individual",
+        path: "/reporte-individual",
+        element: <IndividualReport />,
       },
       {
         icon: <CalendarIcon {...icon} />,

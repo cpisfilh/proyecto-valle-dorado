@@ -26,6 +26,7 @@
     "react-hook-form": "^7.54.2",
     "react-modal": "^3.16.3",
     "react-router-dom": "6.17.0",
+    "react-select": "^5.10.2",
     "react-toastify": "^11.0.3",
     "sweetalert2": "^11.17.2",
     "xlsx": "^0.18.5",
