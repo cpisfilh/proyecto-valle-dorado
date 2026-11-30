@@ -26,6 +26,7 @@ import CreateQuota from "./custom/components/cuotas/CreateQuota";
 import EditQuota from "./custom/components/cuotas/EditQuota";
 import Schedule from "./pages/dashboard/schedule";
 import IndividualReport from "./pages/dashboard/individualReport";
+import GeneralReport from "./pages/dashboard/generalReport";
 import { SignIn, SignUp } from "./pages/auth";
 
 const icon = {
@@ -185,6 +186,12 @@ export const routes = [
         name: "Reporte individual",
         path: "/reporte-individual",
         element: <IndividualReport />,
+      },
+      {
+        icon: <DocumentArrowDownIcon {...icon} />,
+        name: "Reporte general",
+        path: "/reporte-general",
+        element: <GeneralReport />,
       },
       {
         icon: <CalendarIcon {...icon} />,
