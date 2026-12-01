@@ -182,18 +182,6 @@ export const routes = [
         ],
       },
       {
-        icon: <DocumentArrowDownIcon {...icon} />,
-        name: "Reporte individual",
-        path: "/reporte-individual",
-        element: <IndividualReport />,
-      },
-      {
-        icon: <DocumentArrowDownIcon {...icon} />,
-        name: "Reporte general",
-        path: "/reporte-general",
-        element: <GeneralReport />,
-      },
-      {
         icon: <CalendarIcon {...icon} />,
         name: "Cuotas",
         path: "/cuotas",
@@ -211,6 +199,19 @@ export const routes = [
           }
         ],
       },
+      {
+        icon: <DocumentArrowDownIcon {...icon} />,
+        name: "Reporte individual",
+        path: "/reporte-individual",
+        element: <IndividualReport />,
+      },
+      {
+        icon: <DocumentArrowDownIcon {...icon} />,
+        name: "Reporte general",
+        path: "/reporte-general",
+        element: <GeneralReport />,
+      },
+
       // {
       //   icon: <UserCircleIcon {...icon} />,
       //   name: "profile",
